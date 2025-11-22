@@ -1,0 +1,58 @@
+id,title,source,url,author,publish_date,tags,short_summary
+lean_01,The Lean Startup,archive.org,https://ia800509.us.archive.org/7/items/TheLeanStartupErickRies/The%20Lean%20Startup%20-%20Erick%20Ries.pdf,Eric Ries,2011-09-13,validated-learning;MVP,Canonical playbook for MVP and validated learning.
+bmc_01,Business Model Generation,archive.org,https://archive.org/details/bplans_Business_Model_Generation,Osterwalder & Pigneur,2010-01-01,business-model-canvas;strategy,Practical canvas templates for business modeling.
+vpc_01,Value Proposition Canvas,Strategyzer,https://4952096.fs1.hubspotusercontent-na1.net/hubfs/4952096/Assets%20-%20Downloads/The%20Value%20Proposition%20Canvas%20-%20Official%20Template%20from%20Strategyzer.pdf,Strategyzer,2020-01-01,value-prop;template,Official template for mapping customer pains and gains.
+pg_essays,Paul Graham Essays,paulgraham.com,http://paulgraham.com/articles.html,Paul Graham,2023-01-01,founder-mindset;essays,Collection of essays on startup growth and philosophy.
+yc_lib,Y Combinator Startup Library,ycombinator.com,https://www.ycombinator.com/library,Y Combinator,2023-01-01,fundraising;pmf,Guides on fundraising and product-market fit.
+epiphany_01,Four Steps to the Epiphany,archive.org,https://archive.org/details/fourstepstoepiph0000blan,Steve Blank,2013-01-01,customer-development,The manual that launched the Lean Startup movement.
+vd_01,Venture Deals,archive.org,https://archive.org/details/venturedealsbesm0000feld_f5r7,Brad Feld,2012-01-01,fundraising;term-sheets,Definitive guide to understanding VC term sheets.
+fail_01,Top 20 Reasons Startups Fail,cbinsights.com,https://www.cbinsights.com/research-reports/The-20-Reasons-Startups-Fail.pdf,CB Insights,2019-11-06,failure-analysis;risk,Post-mortem analysis of startup failures.
+cooley_01,Cooley GO Legal Templates,cooleygo.com,https://www.cooleygo.com/,Cooley LLP,2023-01-01,legal;SAFE;NDA,Standard legal documents for startups.
+langchain_01,LangChain Documentation,langchain.com,https://docs.langchain.com/,LangChain,2023-01-01,RAG;agents;dev,Documentation for building LLM agents.
+prompt_01,Prompt Engineering Guide,github.com,https://github.com/dair-ai/Prompt-Engineering-Guide,DAIR.AI,2023-01-01,prompts;engineering,Comprehensive guide to prompting strategies.
+react_01,ReAct: Reasoning + Acting,arxiv.org,https://arxiv.org/pdf/2210.03629.pdf,Yao et al.,2022-10-01,reasoning;agent-architecture,Paper on interleaving reasoning and acting in LLMs.
+autogpt_01,Auto-GPT Repository,github.com,https://github.com/Significant-Gravitas/Auto-GPT,Significant-Gravitas,2023-01-01,autonomous-agents;repo,Open source autonomous agent showcase.
+babyagi_01,BabyAGI Repository,github.com,https://github.com/yoheinakajima/babyagi,Yohei Nakajima,2023-01-01,autonomous-agents;repo,Task management AI agent.
+pinecone_01,Pinecone Docs,pinecone.io,https://docs.pinecone.io/,Pinecone,2023-01-01,vector-db;infrastructure,Vector database documentation.
+weaviate_01,Weaviate Docs,weaviate.io,https://docs.weaviate.io/,Weaviate,2023-01-01,vector-db;infrastructure,Open source vector search engine docs.
+chroma_01,Chroma Docs,trychroma.com,https://docs.trychroma.com/,Chroma,2023-01-01,vector-db;infrastructure,Open source embedding database docs.
+effect_01,Effectuation vs Causation,jstor.org,https://www.jstor.org/stable/259121,Sarasvathy,2001-01-01,entrepreneurial-theory,Seminal paper on expert entrepreneur decision making.
+zero_01,Zero to One,archive.org,https://ia801506.us.archive.org/11/items/zero-to-one-book/Zero%20to%20One%20book.pdf,Peter Thiel,2014-09-16,monopoly;startups,Notes on startups and how to build the future.
+hard_01,The Hard Thing About Hard Things,archive.org,https://archive.org/details/benhorowitzshard0000horo,Ben Horowitz,2014-03-04,management;crisis,Practical advice for managing startups during tough times.
+a16z_01,Andreessen Horowitz Library,a16z.com,https://a16z.com/articles/,a16z,2023-01-01,vc;tech-trends,Articles on software eating the world and AI.
+saastr_01,SaaStr Academy,saastr.com,https://www.saastr.com/,Jason Lemkin,2023-01-01,SaaS;ARR;scaling,The bible for scaling SaaS revenue and sales.
+lenny_01,Lenny's Newsletter (Public),lennysnewsletter.com,https://www.lennysnewsletter.com/,Lenny Rachitsky,2023-01-01,product-management;growth,Deep dives on product growth and metrics.
+firstround_01,First Round Review,firstround.com,https://review.firstround.com/,First Round Capital,2023-01-01,management;tactics,Tactical advice for early stage founders.
+naval_01,The Almanack of Naval Ravikant,navalmanack.com,https://www.navalmanack.com/,Eric Jorgenson,2020-01-01,philosophy;wealth,Guide to wealth and happiness for founders.
+stripe_atlas,Stripe Atlas Guides,stripe.com,https://stripe.com/guides/atlas,Stripe,2023-01-01,incorporation;legal,Guides on starting a company and equity.
+mom_test,The Mom Test (Summary),skimmy.io,https://manualofstartups.com/book-summaries/the-mom-test,Rob Fitzpatrick,2013-01-01,customer-interviews,How to talk to customers & learn if your business is good.
+blue_ocean,Blue Ocean Strategy (PDF),archive.org,https://archive.org/details/blueoceanstrategy,Kim & Mauborgne,2005-01-01,strategy;competition,Creating uncontested market space.
+crossing_chasm,Crossing the Chasm (PDF),archive.org,https://archive.org/details/crossingchasm,Geoffrey Moore,1991-01-01,marketing;adoption-curve,Marketing and selling high-tech products to mainstream.
+high_output,High Output Management,archive.org,https://archive.org/details/highoutputmanagement,Andrew Grove,1983-01-01,management;productivity,The essential book on management leverage.
+measure_what_matters,Measure What Matters (OKR),archive.org,https://archive.org/details/measurewhatmatters,John Doerr,2018-01-01,OKRs;goal-setting,How Google and others use OKRs to scale.
+hooked,Hooked: How to Build Habit-Forming Products,archive.org,https://archive.org/details/hookedhowtobuildhabitformingproducts,Nir Eyal,2014-01-01,product-design;psychology,The psychology of user engagement.
+pricing_01,Price Intelligently Blog,paddle.com,https://www.paddle.com/resources,Patrick Campbell,2023-01-01,pricing;monetization,Data-driven SaaS pricing strategies.
+microconf_01,MicroConf Video Archive,microconf.com,https://microconf.com/videos,MicroConf,2023-01-01,bootstrapping;saas,Resources for self-funded startups.
+indie_hackers,Indie Hackers Interviews,indiehackers.com,https://www.indiehackers.com/interviews,Courtland Allen,2023-01-01,bootstrapping;case-studies,Interviews with successful solopreneurs.
+traction_book,Traction: How Any Startup Can Achieve Explosive Growth,archive.org,https://archive.org/details/tractionhowanystartupcanachieveexplosivegrowth,Gabriel Weinberg,2015-01-01,marketing-channels,The 19 channels framework for growth.
+human_ui,Refactoring UI,refactoringui.com,https://www.refactoringui.com/,Adam Wathan,2023-01-01,design;ui-ux,Design tactics for developers.
+shape_up,Shape Up: Stop Running in Circles,basecamp.com,https://basecamp.com/shapeup,Ryan Singer,2019-01-01,product-management;agile,Basecamp's method for product development cycles.
+superhuman_pmf,Superhuman Product Market Fit Engine,firstround.com,https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit,Rahul Vohra,2018-01-01,pmf;metrics,A quantitative approach to measuring PMF.
+post_money_safe,Y Combinator Safe User Guide,ycombinator.com,https://www.ycombinator.com/documents,Y Combinator,2023-01-01,legal;fundraising,Official guide to the Post-Money SAFE.
+nfx_network,NFX Network Effects Bible,nfx.com,https://www.nfx.com/post/network-effects-bible,James Currier,2023-01-01,network-effects;growth,Comprehensive guide to network effects defensibility.
+sequoia_arc,Sequoia Capital: The Arc,sequoiacap.com,https://www.sequoiacap.com/our-story/the-arc/,Sequoia,2023-01-01,company-building,Company building framework from seed to scale.
+series_a_deck,Front Series A Deck,medium.com,https://medium.com/@mathilde/front-series-a-deck-f2e2775a5917,Mathilde Collin,2016-01-01,fundraising;pitch-deck,Transparent example of a successful Series A deck.
+saas_napkin,SaaS Napkin,pointninecap.com,https://medium.com/point-nine-land/the-saas-napkin-2023-9c8964363547,Point Nine Capital,2023-01-01,benchmarks;funding,Valuation and metric benchmarks for SaaS funding rounds.
+open_startups,Open Startups (Baremetrics),baremetrics.com,https://baremetrics.com/open-startups,Baremetrics,2023-01-01,transparency;metrics,Live revenue dashboards of transparent companies.
+marketing_examples,Marketing Examples,marketingexamples.com,https://marketingexamples.com/,Harry Dry,2023-01-01,marketing;copywriting,Case studies of successful marketing copy.
+growth_design,Growth.Design Case Studies,growth.design,https://growth.design/case-studies,Growth.Design,2023-01-01,ux;onboarding,Psychology-based critiques of user flows.
+demand_curve,Demand Curve Playbooks,demandcurve.com,https://www.demandcurve.com/playbooks,Demand Curve,2023-01-01,growth-marketing,Tactical playbooks for acquisition channels.
+segment_academy,Segment Analytics Academy,segment.com,https://segment.com/academy/,Segment,2023-01-01,analytics;data,How to collect and use customer data.
+ltv_cac,LTV:CAC Ultimate Guide,profitwell.com,https://www.profitwell.com/recur/all/ltv-cac-ratio,ProfitWell,2023-01-01,metrics;finance,Deep dive into the most important SaaS efficiency metric.
+churn_benchmarks,SaaS Churn Benchmarks,recurly.com,https://recurly.com/research/churn-rate-benchmarks/,Recurly,2023-01-01,metrics;churn,Industry benchmarks for B2B and B2C churn.
+unit_econ,Unit Economics for Startups,slidebean.com,https://slidebean.com/blog/unit-economics-for-startups,Slidebean,2023-01-01,finance;modeling,Basics of contribution margin and unit economics.
+huggingface_docs,Hugging Face Transformers,huggingface.co,https://huggingface.co/docs/transformers/index,Hugging Face,2023-01-01,ai;engineering,Docs for implementing state-of-the-art ML models.
+openai_cookbook,OpenAI Cookbook,github.com,https://github.com/openai/openai-cookbook,OpenAI,2023-01-01,ai;code-examples,Recipes for using the OpenAI API.
+kaggle_startups,Kaggle Startup Datasets,kaggle.com,https://www.kaggle.com/tags/startups,Kaggle,2023-01-01,datasets;analysis,Datasets regarding startup funding and success.
+sec_edgar,SEC EDGAR Database,sec.gov,https://www.sec.gov/edgar/searchedgar/companysearch.html,SEC,2023-01-01,finance;public-markets,Public company filings and S-1s.
+crunchbase_news,Crunchbase News,news.crunchbase.com,https://news.crunchbase.com/,Crunchbase,2023-01-01,funding;market-trends,Reports on global venture capital funding activity.
